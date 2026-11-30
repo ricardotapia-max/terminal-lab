@@ -1,0 +1,44 @@
+=== Monitor de procesos ===
+Usuario: ricardo
+Fecha: lun 30 nov 2026 17:21:05 -04
+
+=== Procesos del usuario ordenados por %CPU ===
+    PID STAT %CPU %MEM COMMAND
+   6272 R+    100  0.2 ps
+   6270 S+    9.0  0.2 monitor-proceso
+   1637 Ssl   2.5  0.9 speech-dispatch
+   1451 Sl    1.7  4.9 orca
+   1286 Sl    1.0  0.2 VBoxClient
+   1191 S<sl  0.9  1.0 pipewire
+   1697 Sl    0.6  3.1 mate-terminal
+   1652 S     0.6  0.6 sd_espeak-ng
+   1318 S     0.4  0.3 dbus-daemon
+   1362 Sl    0.3  0.5 at-spi2-registr
+   1195 S<Lsl 0.3  1.2 pipewire-pulse
+   1287 Sl    0.1  0.2 VBoxClient
+   1370 Sl    0.1  2.7 marco
+   1194 S<sl  0.1  1.2 wireplumber
+   1305 Sl    0.0  0.2 VBoxClient
+   1360 Sl    0.0  2.3 mate-settings-d
+   1414 Sl    0.0  3.4 caja
+   1456 Sl    0.0  1.9 mate-power-mana
+   1653 Sl    0.0  0.3 sd_dummy
+
+=== Proceso de mayor consumo ===
+   6274 ps              40.0
+
+=== Conteo por estado ===
+      1 R
+     59 S
+      1 Z
+
+=== Proceso de prueba ===
+Proceso de prueba lanzado con PID=6282
+    PID STAT CMD
+   6282 S+   sleep 60
+[1]+  6282 Ejecutando              sleep 60 &
+
+=== Terminacion en dos etapas ===
+Termino correctamente con SIGTERM
+
+Monitoreo completado.
