@@ -27,3 +27,11 @@ echo "=== Conteo por estado ==="
 ps -u "$USER" -o stat | tail -n +2 | cut -c1 | sort | uniq -c
 echo ""
 
+echo "=== Proceso de prueba ==="
+sleep 60 &
+PID=$!
+echo "Proceso de prueba lanzado con PID=$PID"
+ps -p "$PID" -o pid,stat,cmd
+jobs -l
+echo ""
+
