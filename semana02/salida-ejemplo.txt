@@ -1,0 +1,87 @@
+=== /etc ===
+/etc guarda archivos de configuracion del sistema en texto plano.
+total 1012
+-rw-r--r--  1 root root    3981 may  6  2025 adduser.conf
+drwxr-xr-x  3 root root    4096 nov 29 22:39 alsa
+drwxr-xr-x  2 root root    4096 nov 30 02:42 alternatives
+-rw-r--r--  1 root root     460 jun  2  2025 anacrontab
+drwxr-xr-x  3 root root    4096 nov 29 22:35 apache2
+drwxr-xr-x  2 root root    4096 nov 29 22:06 apparmor
+drwxr-xr-x  8 root root    4096 nov 29 22:46 apparmor.d
+drwxr-xr-x  9 root root    4096 nov 29 22:53 apt
+drwxr-xr-x  3 root root    4096 nov 29 22:45 avahi
+-rw-r--r--  1 root root    1997 jul 12 12:58 bash.bashrc
+-rw-r--r--  1 root root      45 ene 12  2025 bash_completion
+drwxr-xr-x  2 root root    4096 nov 29 23:30 bash_completion.d
+-rw-r--r--  1 root root     367 oct 10 13:56 bindresvport.blacklist
+drwxr-xr-x  2 root root    4096 abr 13  2026 binfmt.d
+drwxr-xr-x  2 root root    4096 nov 29 22:45 bluetooth
+drwxr-xr-x  3 root root    4096 nov 29 22:30 ca-certificates
+-rw-r--r--  1 root root    6349 nov 29 22:42 ca-certificates.conf
+drwxr-s---  2 root dip     4096 nov 29 22:42 chatscripts
+drwxr-xr-x  2 root root    4096 nov 29 22:06 console-setup
+--------------------------------------------------
+
+=== /var ===
+/var guarda datos que cambian: registros, colas y caches.
+total 36K
+drwxr-xr-x  2 root root 4,0K nov 30 00:00 backups
+drwxr-xr-x 13 root root 4,0K nov 29 23:22 cache
+drwxr-xr-x 46 root root 4,0K nov 30 02:45 lib
+drwxr-xr-x  2 root root 4,0K nov  8 16:20 local
+lrwxrwxrwx  1 root root    9 nov 29 22:03 lock -> /run/lock
+drwxr-xr-x  9 root root 4,0K nov 30 02:49 log
+drwxrwsr-x  2 root mail 4,0K nov 29 22:03 mail
+drwxr-xr-x  2 root root 4,0K nov 29 22:03 opt
+lrwxrwxrwx  1 root root    4 nov 29 22:03 run -> /run
+drwxr-xr-x  6 root root 4,0K nov 29 22:31 spool
+drwxrwxrwt  6 root root 4,0K nov 30 02:49 tmp
+--------------------------------------------------
+
+=== /home ===
+/home contiene un subdirectorio por usuario con sus archivos personales.
+total 4
+drwx------ 14 ricardo ricardo 4096 nov 30 02:49 ricardo
+--------------------------------------------------
+
+=== /bin ===
+/bin contiene programas esenciales disponibles para todo usuario.
+lrwxrwxrwx 1 root root 7 nov 29 22:03 /bin -> usr/bin
+--------------------------------------------------
+
+=== /tmp ===
+/tmp contiene archivos temporales que se vacian al reiniciar.
+total 0
+drwx------ 2 root    root    40 nov 30 02:48 pulse-PKdhtXMmr18n
+drwx------ 2 ricardo ricardo 60 nov 30 02:49 ssh-ncZGBuq4VQj8
+drwx------ 3 root    root    60 nov 30 02:48 systemd-private-4df75c4012b4402ca22761af48357a76-ModemManager.service-JfuPsI
+drwx------ 3 root    root    60 nov 30 02:48 systemd-private-4df75c4012b4402ca22761af48357a76-polkit.service-gGBQGG
+drwx------ 3 root    root    60 nov 30 02:48 systemd-private-4df75c4012b4402ca22761af48357a76-systemd-logind.service-EsVcNA
+drwx------ 3 root    root    60 nov 30 02:49 systemd-private-4df75c4012b4402ca22761af48357a76-upower.service-ZJO4Ja
+--------------------------------------------------
+
+=== /proc ===
+/proc es un sistema virtual: el kernel genera su contenido al leerlo.
+total 0
+dr-xr-xr-x  9 root             root                           0 nov 30 02:48 1
+dr-xr-xr-x  9 root             root                           0 nov 30 02:48 10
+dr-xr-xr-x  9 rtkit            rtkit                          0 nov 30 02:48 1012
+dr-xr-xr-x  9 root             root                           0 nov 30 02:48 109
+dr-xr-xr-x  9 root             root                           0 nov 30 02:48 11
+dr-xr-xr-x  9 root             root                           0 nov 30 02:48 1109
+dr-xr-xr-x  9 ricardo          ricardo                        0 nov 30 02:49 1140
+dr-xr-xr-x  9 ricardo          ricardo                        0 nov 30 02:49 1143
+dr-xr-xr-x  9 ricardo          ricardo                        0 nov 30 02:49 1158
+dr-xr-xr-x  9 ricardo          ricardo                        0 nov 30 02:49 1159
+dr-xr-xr-x  9 ricardo          ricardo                        0 nov 30 02:49 1161
+dr-xr-xr-x  9 ricardo          ricardo                        0 nov 30 02:49 1162
+dr-xr-xr-x  9 ricardo          ricardo                        0 nov 30 02:49 1163
+dr-xr-xr-x  9 ricardo          ricardo                        0 nov 30 02:49 1164
+dr-xr-xr-x  9 ricardo          ricardo                        0 nov 30 02:49 1165
+dr-xr-xr-x  9 ricardo          ricardo                        0 nov 30 02:49 1193
+dr-xr-xr-x  9 root             root                           0 nov 30 02:48 12
+dr-xr-xr-x  9 ricardo          ricardo                        0 nov 30 02:49 1242
+dr-xr-xr-x  9 ricardo          ricardo                        0 nov 30 02:49 1243
+--------------------------------------------------
+
+Exploracion completada.
