@@ -1,0 +1,26 @@
+=== Sistema ===
+Linux debian-lab 6.12.118+deb13-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.118-1 (2026-11-20) x86_64 GNU/Linux
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+VERSION_CODENAME=trixie
+up 2 hours, 12 minutes
+               total       usado       libre  compartido   búf/caché  disponible
+Mem:           1,4Gi       562Mi       652Mi        10Mi       403Mi       907Mi
+=== Usuario ===
+ricardo
+uid=1000(ricardo) gid=1000(ricardo) grupos=1000(ricardo),24(cdrom),25(floppy),27(sudo),29(audio),30(dip),44(video),46(plugdev),100(users),101(netdev),102(scanner),105(bluetooth),107(lpadmin)
+ricardo cdrom floppy sudo audio dip video plugdev users netdev scanner bluetooth lpadmin
+=== Disco ===
+S.ficheros     Tamaño Usados  Disp Uso% Montado en
+udev             706M      0  706M   0% /dev
+tmpfs            147M  1012K  147M   1% /run
+/dev/sda1         28G   4,9G   22G  19% /
+tmpfs            735M   4,0K  735M   1% /dev/shm
+tmpfs            5,0M   8,0K  5,0M   1% /run/lock
+tmpfs            1,0M      0  1,0M   0% /run/credentials/systemd-journald.service
+tmpfs            735M   4,0K  735M   1% /tmp
+tmpfs            1,0M      0  1,0M   0% /run/credentials/getty@tty1.service
+tmpfs            147M   2,8M  145M   2% /run/user/1000
+12K	.
