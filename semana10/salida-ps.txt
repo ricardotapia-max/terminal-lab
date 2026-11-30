@@ -1,0 +1,142 @@
+Exploracion del sistema - PowerShell
+
+=== /etc ===
+/etc guarda la configuracion del sistema en texto plano.
+
+Name              Length LastWriteTime
+----              ------ -------------
+alsa                     29/11/2026 10:39:51 p. m.
+alternatives             30/11/2026 2:42:42 a. m.
+apache2                  29/11/2026 10:35:28 p. m.
+apparmor                 29/11/2026 10:06:04 p. m.
+apparmor.d               29/11/2026 10:46:16 p. m.
+apt                      29/11/2026 10:53:10 p. m.
+avahi                    29/11/2026 10:45:32 p. m.
+bash_completion.d        29/11/2026 11:30:00 p. m.
+binfmt.d                 13/4/2026 3:38:05 p. m.
+bluetooth                29/11/2026 10:45:25 p. m.
+
+
+--------------------------------------------------
+
+=== /var ===
+/var guarda datos que cambian: registros, colas y caches.
+
+Name    Length LastWriteTime
+----    ------ -------------
+backups        30/11/2026 12:00:38 a. m.
+cache          29/11/2026 11:22:45 p. m.
+lib            30/11/2026 2:45:40 a. m.
+local          8/11/2026 4:20:00 p. m.
+lock           29/11/2026 10:03:27 p. m.
+log            30/11/2026 12:17:47 p. m.
+mail           29/11/2026 10:03:27 p. m.
+opt            29/11/2026 10:03:27 p. m.
+run            29/11/2026 10:03:27 p. m.
+spool          29/11/2026 10:31:00 p. m.
+
+
+--------------------------------------------------
+
+=== /home ===
+/home contiene un subdirectorio por usuario.
+
+Name    Length LastWriteTime
+----    ------ -------------
+ricardo        30/11/2026 5:30:35 p. m.
+
+
+--------------------------------------------------
+
+=== /bin ===
+/bin contiene los programas esenciales del sistema.
+
+Name            Length LastWriteTime
+----            ------ -------------
+X11                    7/11/2025 3:43:44 p. m.
+[               55720  4/6/2025 11:14:05 a. m.
+7z              38     10/4/2026 9:08:58 a. m.
+7za             39     10/4/2026 9:08:58 a. m.
+7zr             39     10/4/2026 9:08:58 a. m.
+aa-enabled      18672  10/4/2025 11:06:25 a. m.
+aa-exec         18672  10/4/2025 11:06:25 a. m.
+aa-features-abi 18664  10/4/2025 11:06:25 a. m.
+aconnect        22840  14/4/2025 4:04:50 p. m.
+acyclic         14816  9/3/2025 12:36:00 p. m.
+
+
+--------------------------------------------------
+
+=== /tmp ===
+/tmp contiene archivos temporales que se borran al reiniciar.
+
+Name                                                                           L
+                                                                               e
+                                                                               n
+                                                                               g
+                                                                               t
+                                                                               h
+----                                                                           -
+pulse-PKdhtXMmr18n                                                              
+ssh-QsESGeXOHyxm                                                                
+systemd-private-3e34eef9f3714e61ac53be198160f3e9-ModemManager.service-lvvOkd    
+systemd-private-3e34eef9f3714e61ac53be198160f3e9-polkit.service-cGaXgp          
+systemd-private-3e34eef9f3714e61ac53be198160f3e9-systemd-logind.service-KeEWHX  
+systemd-private-3e34eef9f3714e61ac53be198160f3e9-upower.service-gxsR12          
+12fde5c2-cbd9-4e7d-abd2-c63145ba6190.zip                                       3
+clr-debug-pipe-7592-2150415-in                                                 0
+clr-debug-pipe-7592-2150415-out                                                0
+CoreFxPipe_PSHost.DD811867.7592.None.pwsh                                      0
+
+
+--------------------------------------------------
+
+=== /proc ===
+/proc es virtual: el kernel genera su contenido al leerlo.
+
+Name Length LastWriteTime
+---- ------ -------------
+1           30/11/2026 12:15:55 p. m.
+1020        30/11/2026 12:16:49 p. m.
+1149        30/11/2026 12:17:46 p. m.
+1173        30/11/2026 12:17:47 p. m.
+1175        30/11/2026 12:17:47 p. m.
+1190        30/11/2026 12:17:48 p. m.
+1191        30/11/2026 12:17:48 p. m.
+1193        30/11/2026 12:17:48 p. m.
+1194        30/11/2026 12:17:48 p. m.
+1195        30/11/2026 12:17:48 p. m.
+
+
+--------------------------------------------------
+
+=== Descubrimiento ===
+Cmdlets con el sustantivo Item:
+
+Name        Source
+----        ------
+Clear-Item  Microsoft.PowerShell.Management
+Copy-Item   Microsoft.PowerShell.Management
+Get-Item    Microsoft.PowerShell.Management
+Invoke-Item Microsoft.PowerShell.Management
+Move-Item   Microsoft.PowerShell.Management
+New-Item    Microsoft.PowerShell.Management
+Remove-Item Microsoft.PowerShell.Management
+Rename-Item Microsoft.PowerShell.Management
+Set-Item    Microsoft.PowerShell.Management
+
+
+Sintesis de la ayuda de Get-ChildItem:
+
+Name     : Get-ChildItem
+Synopsis : 
+           Get-ChildItem [[-Path] <string[]>] [[-Filter] <string>] [-Include <string[]>] [-Exclude <string[]>] [-Recurse] [-Depth <uint>] [-Force] [-Name] [-Attributes <FlagsExpression[FileAttributes]>] [-FollowSymlink] [-Directory] [-File] [-Hidden] [-ReadOnly] [-System] [<CommonParameters>]
+           
+           Get-ChildItem [[-Filter] <string>] -LiteralPath <string[]> [-Include <string[]>] [-Exclude <string[]>] [-Recurse] [-Depth <uint>] [-Force] [-Name] [-Attributes <FlagsExpression[FileAttributes]>] [-FollowSymlink] [-Directory] [-File] [-Hidden] [-ReadOnly] [-System] [<CommonParameters>]
+           
+
+
+Cantidad de elementos en /etc:
+203
+
+Exploracion completada.
